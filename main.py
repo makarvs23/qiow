@@ -1,1 +1,2 @@
-print(1287*3123)
+for i in range(100):
+    print(i)
